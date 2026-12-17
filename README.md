@@ -1,4 +1,4 @@
-I'm odxnoj, I'm 12 years old and from Azerbaijan. I like computers and learning how they work.
+I'm odx, I'm 12 years old and from Azerbaijan. I like computers and learning how they work.
 
 I mostly use C and spend a lot of time exploring UNIX-like systems, especially BSD. I'm also interested in CPUs, computer architecture, operating systems, and low-level programming.
 
