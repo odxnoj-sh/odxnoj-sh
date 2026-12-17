@@ -25,7 +25,6 @@ I like building things, experimenting, and understanding how they work.
   <a href="https://www.c-language.org/">
     <img src="https://img.shields.io/badge/C-blue?style=flat-square&logo=c&logoColor=white" alt="C" height="24" />
   </a>
-  <a href="https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F">
-    <img src="https://img.shields.io/badge/Abort%2C%20Retry%2C%20Fail%3F-_-1B1B1B?style=flat-square&labelColor=1B1B1B&color=1B1B1B" alt="Abort, Retry, Fail?" height="24" />
-  </a>
-</p>
+<a href="https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F">
+  <img src="./abort.png" alt="Abort, Retry, Fail?" height="24" />
+</a>
