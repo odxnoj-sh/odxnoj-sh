@@ -1,29 +1,23 @@
-<div align="center">
+I'm odxnoj, I'm 12 years old and from Azerbaijan. I like computers and learning how they work.
 
-  <h2>odxnoj</h2>
+I mostly use C and spend a lot of time exploring UNIX-like systems, especially BSD. I'm also interested in CPUs, computer architecture, operating systems, and low-level programming.
 
-  <p><i>I'm a tech kiddo interested in UNIX & POSIX systems</i></p>
+I also enjoy working with old hardware, trying different operating systems, and learning about computer history.
 
-  <p>
-    <a href="#"><img src="https://img.shields.io/badge/NetBSD-orange?style=flat-square&logo=netbsd&logoColor=white" /></a>
-    <a href="#"><img src="https://img.shields.io/badge/OpenBSD-yellow?style=flat-square&logo=openbsd&logoColor=black" /></a>
-    <a href="#"><img src="https://img.shields.io/badge/C-blue?style=flat-square&logo=c&logoColor=white" /></a>
-  </p>
+I like building things, experimenting, and understanding how they work.
 
-  <br />
+<br>
 
-  <p>
-    <img src="./68747470733a2f2f6d656469612e74656e6f722e636f6d2f4f62375837397a505a6a6f41414141692f6e65746273642e676966.gif" width="120" alt="NetBSD GIF" />
-  </p>
+<p align="center">
+  <a href="https://www.netbsd.org/"><img src="https://img.shields.io/badge/NetBSD-orange?style=flat-square&logo=netbsd&logoColor=white" /></a>
+  <a href="https://www.openbsd.org/"><img src="https://img.shields.io/badge/OpenBSD-yellow?style=flat-square&logo=openbsd&logoColor=black" /></a>
+  <a href="https://riscv.org/"><img src="https://img.shields.io/badge/RISC--V-283272?style=flat-square" /></a>
+  <a href="https://www.opengroup.org/unix"><img src="https://img.shields.io/badge/UNIX-black?style=flat-square" /></a>
+  <a href="https://man.netbsd.org/vi"><img src="https://img.shields.io/badge/vi%20editor-grey?style=flat-square" /></a>
+  <a href="https://www.c-language.org/"><img src="https://img.shields.io/badge/C-blue?style=flat-square&logo=c&logoColor=white" /></a>
+  <a href="https://www.gnu.org/software/emacs/"><img src="https://img.shields.io/badge/Emacs-purple?style=flat-square&logo=gnuemacs&logoColor=white" /></a>
+</p>
 
-  <p>
-    <img src="./391109548915646411.jpg" width="300" alt="Image" />
-  </p>
-
-</div>
-
-<br />
-
-```c
-/* Write programs that do one thing and do it well.
-   Write programs to work together. */
+<p align="center">
+  <code>/* Keep it simple. */</code>
+</p>
