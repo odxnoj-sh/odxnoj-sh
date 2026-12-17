@@ -6,7 +6,6 @@ I also enjoy working with old hardware, trying different operating systems, and 
 
 I like building things, experimenting, and understanding how they work.
 
-```html
 <p align="center">
   <a href="https://www.netbsd.org/">
     <img src="https://img.shields.io/badge/NetBSD-orange?style=flat-square&logo=netbsd&logoColor=white" alt="NetBSD" height="24" />
@@ -30,4 +29,3 @@ I like building things, experimenting, and understanding how they work.
     <img src="https://img.shields.io/badge/Abort%2C%20Retry%2C%20Fail%3F-_-1B1B1B?style=flat-square&labelColor=1B1B1B&color=1B1B1B" alt="Abort, Retry, Fail?" height="24" />
   </a>
 </p>
-```
