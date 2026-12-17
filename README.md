@@ -5,26 +5,18 @@ I mostly use C and spend a lot of time exploring UNIX-like systems, especially B
 I also enjoy working with old hardware, trying different operating systems, and learning about computer history.
 
 I like building things, experimenting, and understanding how they work.
-
 <p align="center">
-  <a href="https://www.netbsd.org/">
-    <img src="https://img.shields.io/badge/NetBSD-orange?style=flat-square&logo=netbsd&logoColor=white" alt="NetBSD" height="24" />
-  </a>
-  <a href="https://www.openbsd.org/">
-    <img src="https://img.shields.io/badge/OpenBSD-yellow?style=flat-square&logo=openbsd&logoColor=black" alt="OpenBSD" height="24" />
-  </a>
-  <a href="https://www.opengroup.org/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/UNIX_logo.svg" alt="UNIX" height="24" />
-  </a>
-  <a href="https://9front.org/">
-    <img src="https://9p.io/plan9/img/power36.gif" alt="Powered by Plan 9" height="24" />
-  </a>
-  <a href="https://riscv.org/">
-    <img src="https://img.shields.io/badge/Powered%20by-RISC--V-003262?style=flat-square&logo=riscv&logoColor=FDB515" alt="Powered by RISC-V" height="24" />
-  </a>
-  <a href="https://www.c-language.org/">
-    <img src="https://img.shields.io/badge/C-blue?style=flat-square&logo=c&logoColor=white" alt="C" height="24" />
-  </a>
-<a href="https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F">
-  <img src="./abort.png" alt="Abort, Retry, Fail?" height="24" />
-</a>
+  <a href="https://www.netbsd.org/"><img src="https://img.shields.io/badge/NetBSD-orange?style=flat-square&logo=netbsd&logoColor=white" height="20" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.opengroup.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/UNIX_logo.svg" height="20" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://9front.org/"><img src="https://9p.io/plan9/img/power36.gif" height="20" /></a>
+
+  <br /><br />
+
+  <a href="https://riscv.org/"><img src="https://img.shields.io/badge/Powered%20by-RISC--V-003262?style=flat-square&logo=riscv&logoColor=FDB515" height="20" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.c-language.org/"><img src="https://img.shields.io/badge/C-blue?style=flat-square&logo=c&logoColor=white" height="20" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F"><img src="./abort.png" height="20" /></a>
+</p>
